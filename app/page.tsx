@@ -52,7 +52,7 @@ export default function Home() {
                 </Link>
               </HeroActions>
             </div>
-            <div className="hidden lg:block">
+            <div>
               <div className="relative overflow-hidden shadow-2xl">
                 <Image
                   src="/african-students.jpeg"

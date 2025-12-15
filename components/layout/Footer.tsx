@@ -16,6 +16,7 @@ const quickLinks = [
   { name: "Programs", href: "/programs" },
   { name: "Admissions", href: "/admissions" },
   { name: "Contact", href: "/contact" },
+  { name: "Privacy Policy", href: "/privacy" },
 ];
 
 export function Footer() {
